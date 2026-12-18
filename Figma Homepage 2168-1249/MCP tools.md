@@ -1,0 +1,66 @@
+# Figma MCP tools
+
+The connected Figma MCP server returned these tools for this session.
+
+| Tool | Server lists as read-only |
+| --- | --- |
+| `add_code_connect_map` | No |
+| `authorize_mcp_app` | No |
+| `create_branch` | No |
+| `create_custom_skill` | No |
+| `create_generative_plugin` | No |
+| `create_new_file` | No |
+| `create_session` | No |
+| `create_shader` | No |
+| `download_assets` | Yes |
+| `edit_custom_skill` | No |
+| `export_video` | Yes |
+| `generate_diagram` | No |
+| `generate_figma_design` | No |
+| `generate_image` | No |
+| `generate_vector_illustration` | No |
+| `get_code_connect_map` | Yes |
+| `get_code_connect_suggestions` | Yes |
+| `get_comments` | Yes |
+| `get_context_for_code_connect` | Yes |
+| `get_design_context` | Yes |
+| `get_figjam` | Yes |
+| `get_generative_plugin` | Yes |
+| `get_interaction_context` | Yes |
+| `get_libraries` | Yes |
+| `get_metadata` | Yes |
+| `get_motion_context` | Yes |
+| `get_profile_for_chatgpt` | Yes |
+| `get_screenshot` | Yes |
+| `get_shader` | Yes |
+| `get_variable_defs` | Yes |
+| `list_file_shaders` | Yes |
+| `list_generative_plugins` | Yes |
+| `list_shaders` | Yes |
+| `open_figma_mcp_app` | Yes |
+| `open_figma_mcp_app_in_thread` | Yes |
+| `save_file_version` | No |
+| `search_design_system` | Yes |
+| `send_code_connect_mappings` | No |
+| `send_code_to_figma` | No |
+| `send_feedback` | No |
+| `set_comment_resolved_state` | No |
+| `update_generative_plugin` | No |
+| `update_shader` | No |
+| `upload_assets` | No |
+| `use_figma` | No |
+| `weave_build_workflow` | No |
+| `weave_cancel_tool_run` | No |
+| `weave_find_model` | Yes |
+| `weave_get_model_run_output` | Yes |
+| `weave_get_node_catalog` | Yes |
+| `weave_get_tool_inputs` | Yes |
+| `weave_get_tool_run_output` | Yes |
+| `weave_get_workflow` | Yes |
+| `weave_list_tools` | Yes |
+| `weave_request_report` | No |
+| `weave_run_model` | No |
+| `weave_run_tool` | No |
+| `weave_search_workspace` | Yes |
+| `weave_upload_asset` | No |
+| `whoami` | Yes |

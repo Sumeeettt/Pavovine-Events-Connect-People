@@ -1,0 +1,45 @@
+{
+  "mode": "detail",
+  "rootNodeId": "2168:1249",
+  "sources": [
+    {
+      "id": "2154:1178",
+      "name": "Component 24",
+      "path": [
+        "Homepage",
+        "Frame 321",
+        "Component 24"
+      ],
+      "topLevelNode": {
+        "id": "2168:1249",
+        "name": "Homepage"
+      },
+      "interactions": [
+        {
+          "id": "178:1078",
+          "trigger": {
+            "type": "AFTER_DELAY",
+            "delay": 0.0010000000474974513
+          },
+          "actions": [
+            {
+              "type": "CHANGE_TO",
+              "destinationId": "2106:2178",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "LINEAR"
+                },
+                "duration": 9
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "total": 1,
+  "emitted": 1,
+  "truncated": false
+}
